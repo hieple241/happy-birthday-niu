@@ -2,16 +2,16 @@
   "use strict";
   const config = window.BIRTHDAY || {};
   document.querySelectorAll("[data-name]").forEach((el) => {
-    el.textContent = config.name || "Niu";
+    el.textContent = config.name || "Ly";
   });
   document.querySelectorAll("[data-sender]").forEach((el) => {
-    el.textContent = config.sender || "Người thương của Niu";
+    el.textContent = config.sender || "Anh của em";
   });
   if (config.birthday)
     document.querySelector("#birthday-date").textContent = config.birthday;
   if (config.message)
     document.querySelector("#private-message").textContent = config.message;
-  document.title = `Gửi ${config.name || "Niu"}, một ngày thật xinh`;
+  document.title = `Gửi ${config.name || "Ly"}, chiếc thiệp anh nợ em`;
   const dialog = document.querySelector("#letter-dialog");
   let opener;
   document.querySelectorAll(".open-letter").forEach((button) =>
@@ -58,7 +58,7 @@
     );
     document
       .querySelectorAll(
-        ".letter-heading h2,.letter-heading>p,.flower,.letter-paper,.wish-copy h2,.wish-copy>p,.wish-copy>.button,.wish-art,footer>p,footer>h2",
+        ".memory-copy h2,.memory-statement,.memory-copy>p:last-of-type,.memory-copy>.text-button,.letter-heading h2,.letter-heading>p,.flower,.letter-paper,.wish-copy h2,.wish-copy>p,.wish-copy>.button,.wish-art,footer>p,footer>h2",
       )
       .forEach((el) => observer.observe(el));
   }
@@ -70,7 +70,7 @@
     candles.classList.add("out");
     candles.setAttribute("aria-label", "Nến đã được thổi tắt");
     document.querySelector("#wish-result").textContent =
-      `Điều ước của ${config.name || "Niu"} đã được gửi đến những vì sao.`;
+      `Điều ước của ${config.name || "Ly"} đã được gửi đến những vì sao. Anh sẽ cùng em chờ nó thành sự thật.`;
     blow.hidden = true;
     relight.hidden = false;
     relight.focus({ preventScroll: true });

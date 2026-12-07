@@ -174,6 +174,51 @@ button:active {
   font-size: 13px;
   margin: 24px 0 0;
 }
+.memory-section {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.8fr) 1.2fr;
+  gap: clamp(56px, 9vw, 140px);
+  align-items: center;
+  padding-block: 145px 40px;
+}
+.photo-print {
+  margin: 0;
+  background: var(--paper);
+  padding: 18px 18px 26px;
+  transform: rotate(-3deg);
+}
+.photo-print img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(0.88) contrast(0.96);
+}
+.photo-print figcaption {
+  margin-top: 18px;
+  text-align: center;
+  font: italic 20px/1.4 var(--serif);
+}
+.memory-copy {
+  max-width: 650px;
+}
+.memory-copy h2 {
+  font-size: clamp(52px, 6.4vw, 88px);
+}
+.memory-statement {
+  margin: 30px 0 20px;
+  max-width: 19ch;
+  font: 500 clamp(26px, 2.3vw, 34px)/1.3 var(--serif);
+}
+.memory-copy > p:last-of-type {
+  max-width: 57ch;
+  margin: 0 0 22px;
+}
+.memory-copy .text-button {
+  color: var(--accent);
+  font-weight: 600;
+}
 .letter-section {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
@@ -436,6 +481,9 @@ body:has(dialog[open]) {
 .hero-art {
   animation: arrive-art 1.1s ease both;
 }
+.photo-print {
+  animation: arrive-photo 1s ease both;
+}
 .card-top,
 .card-bottom,
 .handnote {
@@ -459,6 +507,16 @@ body:has(dialog[open]) {
   to {
     opacity: 1;
     transform: translateY(0) rotate(-5deg);
+  }
+}
+@keyframes arrive-photo {
+  from {
+    opacity: 0;
+    transform: translateY(25px) rotate(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(-3deg);
   }
 }
 @keyframes flicker {
@@ -496,6 +554,10 @@ body:has(dialog[open]) {
   .letter-section {
     gap: 40px;
     padding-block: 100px;
+  }
+  .memory-section {
+    gap: 48px;
+    padding-block: 100px 25px;
   }
   .letter-paper {
     padding: 30px;
@@ -596,6 +658,22 @@ body:has(dialog[open]) {
     grid-template-columns: 1fr;
     gap: 35px;
     padding-block: 85px;
+  }
+  .memory-section {
+    grid-template-columns: 1fr;
+    gap: 52px;
+    padding-block: 85px 10px;
+  }
+  .photo-print {
+    width: min(88%, 370px);
+    justify-self: center;
+    padding: 14px 14px 22px;
+  }
+  .memory-copy h2 {
+    font-size: 54px;
+  }
+  .memory-statement {
+    font-size: 24px;
   }
   .letter-heading {
     position: relative;

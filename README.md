@@ -1,6 +1,6 @@
-# Gửi Niu, một ngày thật xinh
+# Gửi Ly, chiếc thiệp anh nợ em
 
-Website chúc mừng sinh nhật bằng tiếng Việt, phong cách thiệp giấy hồng và mực đỏ rượu.
+Website chúc mừng sinh nhật anh viết riêng cho Ly, phong cách thiệp giấy hồng và mực đỏ rượu.
 
 ## Chạy trang
 
@@ -18,7 +18,7 @@ Sửa `config.js`: tên người nhận (`name`), người gửi (`sender`), ng�
 - Ước nguyện, thổi nến, thắp nến lại và pháo giấy.
 - Nhạc hộp nhạc tự tạo với Web Audio, chỉ bật sau khi bấm nút.
 - Giao diện điện thoại, máy tính bảng và máy tính; tôn trọng cài đặt giảm chuyển động.
-- Tranh bánh kem, cành hoa và trái tim được vẽ riêng bằng SVG; không có ảnh cá nhân hay tài nguyên ảnh bên ngoài.
+- Ảnh của Ly được lấy từ ảnh đại diện công khai mà người tặng cung cấp; tranh bánh kem, cành hoa và trái tim được vẽ riêng bằng SVG.
 - Font Cormorant Garamond và Be Vietnam Pro từ Google Fonts, có font hệ thống dự phòng khi mất mạng.
 
 ## GitHub Pages
